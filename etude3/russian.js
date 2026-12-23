@@ -338,21 +338,24 @@ function Alphabet2Glyph(c) {
 
 function drawGlyphWithSesameSeeds(data, xpos, ypos, scale, generation) {
     const drawLineWithSesameSeeds = function(x1, y1, x2, y2) {
-        const count = 8;
+        const styles = [
+            'rgb(255, 177, 185)', 
+            'rgb(255, 223, 185)',
+            'rgb(255, 255, 185)',
+            'rgb(64, 64, 64)',
+            'rgb(0, 0, 0)'
+        ];
+        const count = 7;
         const xstep = (x2 - x1) / count;
         const ystep = (y2 - y1) / count;
 
-        ctx.fillStyle = 'rgb(0, 0, 0)';
+        ctx.fillStyle = styles[Math.floor(styles.length * Math.random())];
         for (var i = 0; i < count; i++) {
             const x = x1 + (i * xstep);
             const y = y1 + (i * ystep);
-            const noise1 = 1 * Math.floor(Math.sin(generation + i));
-            const noise2 = 2 * Math.floor(Math.cos(generation + i));
+            const noise = Math.floor(4 * Math.random()) - 2;
 
-            ctx.fillRect(x - noise1, y + noise2, 1, 1);
-            ctx.fillRect(x + noise2, y - noise1, 1, 1);
-            ctx.fillRect(x + noise1, y - noise2, 1, 1);
-            ctx.fillRect(x - noise2, y + noise1, 1, 1);
+            ctx.fillRect(x + noise, y + noise, 1, 1);
         }
     };
 

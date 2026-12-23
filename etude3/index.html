@@ -12,8 +12,17 @@ body {
     background: #c0c0c0;
     font-family: 'Courier New', monospace;
 }
+canvas {
+    max-width: 100%;
+}
 .has-items-centered {
     text-align: center;
+}
+.art-title {
+    font-style: italic;
+}
+.art-url {
+    text-decoration: underline dotted #777 1px;
 }
 -->
         </style>
@@ -22,9 +31,8 @@ body {
     <body onload="init();">
 
         <h1>
-            etude3 
+            &#x1f382; etude3 
         </h1>
-
         <p class="has-items-centered">
             <canvas id="canvas">
                 html5 canvas element 
@@ -36,13 +44,30 @@ body {
                 Go! 
             </button>
         </p>
-
+        <p>
+            I created this to represent some aspect of the following story which might be the one Korean people are taking about now. According to the story, a woman had asked her mother for a cake by <em>Sungsimdang,</em> a very famous confectionery in Daejeon City of South Korea, to be brought for her own birthday. But her mother, in her 70s, instead of buying one at the confectionery's, made it from scratch with steamed rice cake and red mung beans. She also decorated it with black sesame seeds, to represent a letter '축' which stands for 'celebration'. This story seemed to be well shared among Korean society and still heart-warming to those outside it. 
+        </p>
+        <p class="art-title">
+            (12. 22) “성심당 시루케이크 먹고 싶다” 했더니…70대 엄마가 새벽부터 만든 것 
+        </p>
+        <p><a class="art-url" href="https://weekly.chosun.com/news/articleView.html?idxno=60985" target="_blank" rel="noopener noreferrer">
+            https://weekly.chosun.com/news/articleView.html?idxno=60985 
+        </a></p>
+        <p>
+            Meanwhile a Taiwanese outlet reportedly described Sungsimdang as 'Nvidia of Daejeon'. But this one is less heart-warming. hehe 
+        </p>
+        <p class="art-title">
+            (12. 22) "5만원짜리를 15만원에 산다"...대만 언론도 주목한 '대전의 엔비디아' 
+        </p>
+        <p><a class="art-url" href="https://www.mt.co.kr/society/2026/12/22/2026122217470345950" target="_blank" rel="noopener noreferrer">
+            https://www.mt.co.kr/society/2026/12/22/2026122217470345950 
+        </a></p>
         <p style="text-align: center;">
             &copy; 2026 미야지마 who has worked at KIX3 
         </p>
 
-        <script src="./russian.js"></script>
-        <script src="./etude3.js"></script>
+        <script src="./russian.js?v=0.1"></script>
+        <script src="./etude3.js?v=0.1"></script>
     </body>
 
 </html>
